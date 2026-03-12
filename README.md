@@ -48,14 +48,28 @@ python3 --version
 
 ### Step 1 — Export your Claude.ai data
 
-1. Go to [claude.ai](https://claude.ai)
-2. Click your avatar (bottom left) → **Settings**
-3. Go to **Privacy** → **Export Data**
-4. Click **Export Data** and wait for the email from Anthropic
-5. Download the ZIP file and extract it
-6. Locate `conversations.json` inside the extracted folder
+> ⚠️ **The export must be requested from the desktop website** (claude.ai in a browser). It is not available from the Claude iOS or Android apps.
 
-> The export includes all your conversations across all projects. Depending on how much you use Claude, the file can range from a few MB to 100+ MB.
+**On the Claude.ai website:**
+
+1. Open [claude.ai](https://claude.ai) and sign in
+2. Click your **initials or profile icon** in the bottom-left corner of the sidebar
+3. Select **Settings** from the menu that appears
+4. In Settings, click the **Privacy** section in the left sidebar
+5. Scroll down to find the **Export Data** button and click it
+6. Claude will confirm your request — check your email inbox
+
+**In your email:**
+
+7. Wait for an email from Anthropic (usually arrives within a few minutes, but can take longer for large accounts)
+8. Click the **download link** in the email — it expires after **24 hours**, so download it promptly
+9. Save and extract the ZIP file
+
+**Inside the ZIP:**
+
+10. Locate `conversations.json` — this is the file the script needs
+
+> The export contains all your conversations across all projects. Depending on how much you've used Claude, the file typically ranges from a few MB to 100+ MB.
 
 ### Step 2 — Download the script
 
